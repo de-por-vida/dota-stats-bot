@@ -1,2 +1,5 @@
 config.py
 doter_form.sql
+.idea/
+__pycache__/
+*.pyc
